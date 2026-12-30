@@ -1,0 +1,45 @@
+import type { ModeId } from "../game/logic.ts";
+
+export type { ModeId };
+
+export type Dictionary = {
+  appName: string;
+  subtitle: string;
+  source: string;
+  description: string;
+  modes: Record<ModeId, string>;
+  lessons: Record<ModeId, string>;
+  mines: string;
+  mine: string;
+  time: string;
+  restart: string;
+  open: string;
+  flag: string;
+  tool: string;
+  best: string;
+  noBest: string;
+  winOne: string;
+  winMany: string;
+  youWin: string;
+  youLose: string;
+  generating: string;
+  generateFail: string;
+  mute: string;
+  unmute: string;
+  language: string;
+  controls: string;
+  ready: string;
+  hidden: string;
+  empty: string;
+  exploded: string;
+  wrongFlag: string;
+  flagged: string;
+  cellWhere: string;
+  guideTitle: string;
+  guideGameTitle: string;
+  guideGame: string;
+  guideTrainTitle: string;
+  guideTrain: string;
+  guidePracticeTitle: string;
+  guidePractice: string;
+};
